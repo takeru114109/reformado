@@ -1,0 +1,40 @@
+h1 {
+	color: maroon;
+	text-align: center;
+}
+
+h3 {
+	text-align: center;
+} 
+
+
+body {
+	background-color: orange
+}
+
+div {
+	display: flex;
+	background-color: white;
+	width: 1000x;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 20px;
+	width: 1000px;
+}
+
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: light purple;
+	cursor:  pointers;
+}
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: red;
+	cursor: pointer;
+}
